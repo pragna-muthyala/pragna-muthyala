@@ -8,7 +8,7 @@ I'm a technology enthusiast interested in software development, artificial intel
 - Programming: Python, Java
 - Database: SQL
 - Web Technologies: HTML, CSS, JavaScript
-- Tools: GitHub, Canva
+- Tools: GitHub
 
 ### 🎓 Education
 B.Tech – Artificial Intelligence & Machine Learning
