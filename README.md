@@ -20,3 +20,4 @@ B.Tech – Artificial Intelligence & Machine Learning
 
 ### 🤝 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/pragna-muthyala-2b801237a/
+- Leetcode: https://leetcode.com/u/pragna_muthyala/
